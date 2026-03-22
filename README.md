@@ -37,7 +37,7 @@
   <h2>👋 About Me</h2>
   <p style="max-width:600px; font-size:18px;">
     Hi! My name is <strong>Vladislav</strong> — a passionate developer who loves building high-quality and efficient solutions.<br/>
-    I specialize in <strong>C#</strong>, <strong>JavaScript</strong>, and <strong>Unity</strong>. <br/>
+    I specialize in <strong>JavaScript</strong> and  <strong>C#</strong>. <br/>
     Here, I share my projects, experiment with new ideas, and constantly improve my skills.<br/>
     <strong>Open to collaboration and new opportunities!</strong> 🤝
   </p>
